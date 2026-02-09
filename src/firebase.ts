@@ -4,15 +4,16 @@ import { getFirestore } from "firebase/firestore";
 import { getStorage } from "firebase/storage";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyC5SiCKmy95QLEpYCHRMNfLBYbHTT-2PbI",
-  authDomain: "syt-registration.firebaseapp.com",
-  projectId: "syt-registration",
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
+  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
+  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
   // 如果不用 Storage，可以暂时不写 storageBucket
-  storageBucket: "syt-registration.firebasestorage.app",
-  messagingSenderId: "1040032541979",
-  appId: "1:1040032541979:web:3d7e0777abc79de00fb7be",
-  measurementId: "G-V36990K50J"
+  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
+  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
+  appId: import.meta.env.VITE_FIREBASE_APP_ID,
+  measurementId: import.meta.env.VITE_FIREBASE_MEASUREMENT_ID,
 };
+
 
 const app = initializeApp(firebaseConfig);
 
